@@ -1,0 +1,23 @@
+# 数据文件
+data/
+*.pth
+*.pt
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE 配置（PyCharm）
+.idea/
+.vscode/
+
+# 虚拟环境
+env/
+venv/
+.venv/
+
+# 其他临时文件
+*.log
+*.out
+.DS_Store
